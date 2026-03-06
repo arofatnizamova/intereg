@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intereg</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css" media="all">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="bg-main">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container border-bottom">
+                <a class="navbar-brand" href="index.html">
+                    <img src="icons/logo.svg" alt="" class="logo">
+                </a>
+                <div class="d-flex d-lg-none gap-2 align-items-center">
+
+                    <div class="dropdown">
+                        <button class="btn dropdown-toggle nav-link" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            RU <span class="rounded-2 fi fi-ru  fs-5"></span>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Английский</a></li>
+                        </ul>
+                    </div>
+                    <a href="tel:+998901234567"><i class="fa-solid text-acsent  fa-phone-volume"></i></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <div class="collapse navbar-collapse justify-content-end gap-xl-4 gap-2" id="navbarNavDropdown">
+                    <ul class="navbar-nav gap-xl-4">
+                        <li class="nav-item">
+                            <a class="nav-link " href="index.html">Главная</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="about.html">О нас</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="partners.html">Наши партнеты</a>
+                        </li>
+                        <li class="nav-item">
+                            <div class="dropdown">
+                                <button class="nav-link" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Услуги
+                                </button>
+                                <ul class="dropdown-menu ">
+                                    <li><a class="dropdown-item nav-link ps-3" href="registration.html">Регистрация медицинских изделий</a></li>
+                                    <li><a class="dropdown-item nav-link ps-3" href="changes.html">Продление и внесение изменений ру</a></li>
+                                    <li><a class="dropdown-item nav-link ps-3" href="sertification.html">Сертификация продукции</a></li>
+                                    <li><a class="dropdown-item nav-link ps-3" href="registration-medicine.html">Регистрация лекарственных средств</a></li>
+                                    <li><a class="dropdown-item nav-link ps-3" href="customs.html">Таможенное оформление образцов для регистрации</a></li>
+                                    <li><a class="dropdown-item nav-link ps-3" href="simplified-registration.html">Упрощенная регистрация</a></li>
+                                    <li><a class="dropdown-item nav-link ps-3" href="import-permit.html">Разрешение на ввоз</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="news.html">Новости и Статьи</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacts.html">Контакты</a>
+                        </li>
+                    </ul>
+                    <a href="tel:+998901234567" class="nav-link d-lg-block d-none"><i class="fa-solid fa-phone-volume"></i>+99890 123-45-67</a>
+                    <div class="dropdown d-lg-block d-none">
+                        <button class="btn dropdown-toggle nav-link" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            RU <span class="rounded-2 fi fi-ru  fs-5"></span>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item nav-link px-1" href="#">Английский</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="bg-main py-5">
+            <div class="container border-bottom pb-5">
+                <h3 class="text-corp text-xl fw-bold mb-5 d-lg-none text-center">О нас</h3>
+                <div class="row gy-4 justify-content-lg-between">
+                    <div class="col-lg-5">
+                        <img src="images/about-page/1.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="w-100 h-100 d-flex justify-content-center flex-column text-sm">
+                            <h3 class="text-corp text-xl fw-bold mb-5 d-lg-block d-none">О нас</h3>
+                            <p class="mb-0 text-lg-start text-center">
+                                Компания ИП ООО «Infinity Intertrade» (бренд INTEREG) — специализированный экспертный центр в области регистрации медицинских изделий ,и лекарственных средств, БАД  и
+                                сертификации в Республике
+                                Узбекистан
+                                <br><br>
+                                С момента основания нашей главной целью стало создание простых и эффективных решений для выхода международных производителей на локальный рынок. Мы выступаем надежным
+                                связующим звеном между мировыми
+                                инновациями и национальной системой здравоохранения, обеспечивая строгое соответствие продукции международным стандартам и актуальному законодательству
+
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-lg-5 gy-4 justify-content-lg-between">
+                    <div class="col-lg-5">
+                        <div class="w-100 h-100 d-flex justify-content-center flex-column text-sm">
+                            <h3 class="text-corp text-xl fw-bold mb-5 d-lg-block d-none">Миссия INTEREG</h3>
+                            <p class="mb-0 text-lg-start text-center">
+                                Мы выступаем надежным интеллектуальным мостом между глобальными медицинскими инновациями и системой здравоохранения Узбекистана. Мы берем на себя сложность регуляторных
+                                барьеров, чтобы качественные
+                                технологии, лекарства и оборудование становились доступными врачам и пациентам максимально быстро, прозрачно и в полном соответствии с законом.
+
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <img src="images/about-page/2.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+            <div class="container mt-5">
+                <h3 class="mb-5 fw-bold text-corp text-lg-start text-center text-uppercase text-xl">Наши приоритеты</h3>
+                <div class="row gy-4">
+                    <div class="col-lg-7">
+                        <div class="w-100">
+                            <p class="text-lg-start text-center mb-5 text-sm">
+                                Задача INTEREG — создавать простые решения и быть проводником на пути к глобальному рынку медицинских изделий. Мы помогаем качественным технологиям быстрее
+                                достигать врачей и пациентов, беря на себя
+                                всю сложность регуляторных процессов
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row gy-4">
+                    <div class="col-lg-4">
+                        <div class="w-100 h-100 bg-light-blue justify-content-between p-3 d-flex gap-2 rounded-3">
+                            <div class="">
+                                <p class="text-md fw-bold">Безупречное качество</p>
+                                <p class="text-sm opacity-75 lh-sm">
+                                    Мы работаем по стандартам ISO 9001:2015, гарантируя точность на каждом этапе
+                                </p>
+                            </div>
+                            <img src="icons/about/1.svg" alt="" class="icon-sm-size">
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="w-100 h-100 bg-light-blue justify-content-between p-3 d-flex gap-2 rounded-3">
+                            <div class="">
+                                <p class="text-md fw-bold">Экспертность</p>
+                                <p class="text-sm opacity-75 lh-sm">
+                                    Мы глубоко погружены в нормативно-правовую базу и уже сегодня работаем по новым регламентам 2026 года
+                                </p>
+                            </div>
+                            <img src="icons/about/2.svg" alt="" class="icon-sm-size">
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="w-100 h-100 bg-light-blue justify-content-between p-3 d-flex gap-2 rounded-3">
+                            <div class="">
+                                <p class="text-md fw-bold">Результативность</p>
+                                <p class="text-sm opacity-75 lh-sm">
+                                    Нашим приоритетом является своевременный и легальный вывод продукции заказчика на рынок
+                                </p>
+                            </div>
+                            <img src="icons/about/3.svg" alt="" class="icon-sm-size">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-5">
+            <div class="container">
+                <div class="position-relative pb-lg-0 pb-5">
+                    <h3 class="mb-5 py-lg-5 fw-bold text-corp text-lg-start text-center text-uppercase text-xl">Наша команда</h3>
+                    <div class="btn-container-services d-flex gap-3">
+                        <button class="slider-prev bg-transparent border-0">
+                            <i class="bi bi-arrow-left fs-1 text-corp"></i>
+                        </button>
+                        <button class="slider-next bg-transparent border-0">
+                            <i class="bi bi-arrow-right fs-1 text-corp"></i>
+                        </button>
+                    </div>
+                    <div class="slick-slider reviews mb-lg-0  mb-4">
+                        <div class="slider-item px-2">
+                            <div class="w-100">
+                                <img src="images/about-page/team/1.png" alt="" class="img-fluid">
+                                <p class="mt-3 fw-bold text-md">Анеля Ярмагаметова</p>
+                                <p class="text-sm opacity-75 fw-light lh-sm">Руководитель отдела регистрации МИ и сертификации</p>
+                            </div>
+                        </div>
+                        <div class="slider-item px-2">
+                            <div class="w-100">
+                                <img src="images/about-page/team/2.png" alt="" class="img-fluid">
+                                <p class="mt-3 fw-bold text-md">Ирода Зупарова</p>
+                                <p class="text-sm opacity-75 fw-light lh-sm">Ассистент отдела регистрации МИ и сертификации</p>
+                            </div>
+                        </div>
+                        <div class="slider-item px-2">
+                            <div class="w-100">
+                                <img src="images/about-page/team/3.png" alt="" class="img-fluid">
+                                <p class="mt-3 fw-bold text-md">Ислом Маматкулов</p>
+                                <p class="text-sm opacity-75 fw-light lh-sm">Менеджер отдела регистрации МИ и сертификации</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="position-relative">
+            <img src="images/about-page/3.png" alt="" class="w-100 object-fit-cover h-300">
+            <div class="position-absolute about-info-container z-3 w-100">
+                <div class="container">
+                    <div class="bg-white text-center p-4 rounded-1">
+                        <h3 class="text-corp text-uppercase text-xl fw-bold ">Опыт</h3>
+                        <p class="text-corp text-uppercase  text-lg"> Которому доверяют</p>
+                        <p class="text-xs ">
+                            За годы работы мы сформировали портфель из более чем 50 успешно зарегистрированных медицинских изделий. Нам доверяют крупнейшие игроки мирового рынка здравоохранения, среди
+                            которых: Johnson & Johnson,
+                            Medtronic, Baxter, TOSOH Corporation, Horiba, Zhuhai DL Biotech, Ascensia Diabetes Care, AESCULAP, Cordis, VSY Biotechnology.
+                            Работа с такими брендами подтверждает нашу способность решать задачи любого масштаба
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="pb-5 pt-custom bg-main">
+            <div class="container">
+                <h3 class="mb-5 fw-bold text-corp text-lg-start text-center text-uppercase text-xl">Наши предложения</h3>
+                <p class="text-lg-start text-center mb-5 text-sm">
+                    Мы предоставляем полный цикл услуг в режиме «единого окна»
+                </p>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="w-100">
+                            <div class="row gy-5 justify-content-between">
+                                <div class="col-lg-4">
+                                    <div class="w-100 h-100">
+                                        <span class="number">01</span>
+                                        <p class="text-corp fw-bold text-md lh-sm">
+                                            Регистрация «под ключ»
+                                        </p>
+                                        <p class="lh-sm text-sm text-corp">
+                                            Прохождение всех этапов экспертизы в ГУ «Центр безопасности фармацевтической продукции»
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-lg-5">
+                                    <div class="w-100 h-100">
+                                        <span class="number">02</span>
+                                        <p class="text-corp fw-bold text-md lh-sm">
+                                            Управление документацией
+                                        </p>
+                                        <p class="lh-sm text-sm text-corp">
+                                            Профессиональный аудит и формирование регистрационного досье
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="w-100 h-100">
+                                        <span class="number">03</span>
+                                        <p class="text-corp fw-bold text-md lh-sm">
+                                            Регистрация по признанию
+                                        </p>
+                                        <p class="lh-sm text-sm text-corp">
+                                            Вывод продукции на рынок за 15 рабочих дней для владельцев сертификатов FDA, CE, EMA, MFDS, PMDA, MHRA
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-lg-5">
+                                    <div class="w-100 h-100">
+                                        <span class="number">04</span>
+                                        <p class="text-corp fw-bold text-md lh-sm">
+                                            Взаимодействие с регуляторами
+                                        </p>
+                                        <p class="lh-sm text-sm text-corp">
+                                            Представление интересов клиента в государственных экспертных организациях
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="w-100 h-100">
+                                        <span class="number">05</span>
+                                        <p class="text-corp fw-bold text-md lh-sm">
+                                            Представительство
+                                        </p>
+                                        <p class="lh-sm text-sm text-corp">
+                                            Оказание услуг уполномоченного представителя производителя
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-light-blue py-5">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-4">
+                    <div class="w-100">
+                        <img src="icons/logo.svg" alt="" class="footer-logo">
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="w-100">
+                        <p class="text-corp fw-semibold">Услуги</p>
+                        <ul class="list-unstyled text-corp text-xs">
+                            <li>
+                                <a href="registration.html" class="mb-3 d-block">Регистрация медицинских изделий</a>
+                            </li>
+                            <li>
+                                <a href="registration.html" class="mb-3 d-block">Продление и внесение изменений ру</a>
+                            </li>
+                            <li>
+                                <a href="registration.html" class="mb-3 d-block">Сертификация продукции</a>
+                            </li>
+                            <li>
+                                <a href="registration.html" class="mb-3 d-block">Регистрация лекарственных средств</a>
+                            </li>
+                            <li>
+                                <a href="registration.html" class="mb-3 d-block">Таможенное оформление образцов для регистрации</a>
+                            </li>
+                            <li>
+                                <a href="registration.html" class="mb-3 d-block">Упрощенная регистрация</a>
+                            </li>
+                            <li>
+                                <a href="registration.html" class="mb-3 d-block">Разрешение на ввоз</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <div class="w-100">
+                        <p class="text-corp fw-semibold">Ссылки</p>
+                        <ul class="list-unstyled text-corp text-xs">
+                            <li>
+                                <a href="index.html" class="mb-3 d-block">Главная</a>
+                            </li>
+                            <li>
+                                <a href="about.html" class="mb-3 d-block">О нас</a>
+                            </li>
+                            <li>
+                                <a href="partners.html" class="mb-3 d-block">Наши партнеры</a>
+                            </li>
+                            <li>
+                                <a href="index.html#services" class="mb-3 d-block">Услуги</a>
+                            </li>
+                            <li>
+                                <a href="news.html" class="mb-3 d-block">Новости и статьи</a>
+                            </li>
+                            <li>
+                                <a href="contacts.html" class="mb-3 d-block">Контакты</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <div class="w-100">
+                        <p class="text-corp fw-semibold">Контакты</p>
+                        <ul class="list-unstyled text-corp text-xs">
+                            <li>
+                                <a href="tel:+998884905530" class="mb-3 d-flex align-items-center gap-2">
+                                    <i class="bi bi-telephone-plus  fs-6"></i>
+                                    <span>+998 88 490-55-30</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="mailto:info.reg@intrade.uz" class="mb-3 d-flex align-items-center gap-2">
+                                    <i class="bi bi-envelope  fs-6"></i>
+                                    <span>info.reg@intrade.uz</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://wa.me/998884905530" class="mb-3 d-flex align-items-center gap-2">
+                                    <i class="bi bi-whatsapp  fs-6"></i>
+                                    <span>@info_intereg</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://t.me/info_intereg" class="mb-3 d-flex align-items-center gap-2">
+                                    <i class="bi bi-telegram  fs-6"></i>
+                                    <span>@info_intereg</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://kit.fontawesome.com/ab16f4767e.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+
+</body>
+
+</html>

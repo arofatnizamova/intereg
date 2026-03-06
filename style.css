@@ -1,0 +1,284 @@
+:root {
+    --color-accent: #3B97C5;
+    --color-light: #F0F9FF;
+    --color-corp: #284D67;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* typography */
+.text-3xl {
+    font-size: clamp(2.5rem, 1.875rem + 3.125vw, 5.625rem);
+}
+
+.text-2xl {
+    font-size: clamp(1.125rem, 0.725rem + 2vw, 3.125rem);
+}
+
+.text-xl {
+    font-size: clamp(1.375rem, 1.15rem + 1.125vw, 2.5rem);
+}
+
+.text-lg {
+    font-size: clamp(1rem, 0.875rem + 0.625vw, 1.625rem);
+}
+
+.text-md {
+    font-size: clamp(1.125rem, 1.075rem + 0.25vw, 1.375rem);
+}
+
+.text-sm {
+    font-size: clamp(0.875rem, 0.85rem + 0.125vw, 1rem);
+}
+
+.text-xs {
+    font-size: clamp(0.8125rem, 0.8rem + 0.0625vw, 0.875rem);
+}
+
+/* utils */
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    /* количество строк */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.line-clamp-4 {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.text-acsent {
+    color: var(--color-accent);
+}
+
+.text-dirt {
+    color: #787878;
+}
+
+.text-corp {
+    color: var(--color-corp);
+}
+
+.text-light-blue {
+    color: #F0F0F0;
+}
+
+.bg-corp {
+    background: var(--color-corp);
+}
+
+.bg-main {
+    background: #F9FAFE;
+}
+
+.bg-light-blue {
+    background: var(--color-light);
+}
+
+.w-lg-fit-content {
+    width: fit-content;
+}
+
+/* styles custom */
+.fi-ru {
+    background-image: url('icons/ru.svg');
+}
+
+.dropdown-toggle::after {
+    display: none;
+}
+
+.nav-link {
+    font-size: clamp(0.8125rem, 0.8rem + 0.0625vw, 0.875rem);
+}
+
+.dropdown-menu[data-bs-popper] {
+    left: unset;
+    right: 0;
+}
+
+.navbar-toggler {
+    border: none;
+
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.navbar-toggler-icon {
+    width: 1em;
+    height: 1.5em;
+    background-image: url('icons/burger.svg');
+}
+
+.photo-block {
+    position: relative;
+    width: 520px;
+}
+
+.partners .slider-item {
+    height: 200px;
+}
+
+.btn-primary {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--color-corp);
+    --bs-btn-border-color: var(--color-corp);
+    --bs-btn-hover-bg: #284d6778;
+    --bs-btn-hover-border-color: #284d6778;
+
+}
+
+.icon-sm-size {
+    height: 40px;
+}
+
+.title-height {
+    height: 55px;
+}
+
+.services p {
+    height: 40px;
+}
+
+.btn-container-services {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.form-control {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    border-bottom: 1px solid black;
+    padding-left: 0;
+}
+
+.form-control::placeholder {
+    color: #999999;
+    font-size: 16px;
+}
+
+.news-img {
+    height: 400px;
+}
+
+.number {
+    color: #9DB4C4;
+    font-weight: 700;
+    font-size: 40px;
+}
+
+.about-info-container {
+    bottom: -100px;
+}
+
+.pt-custom {
+    padding-top: 150px;
+}
+
+.banner-img-position {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 90%;
+    width: 50%;
+    object-fit: cover;
+}
+
+.bg-overlay {
+    background: rgba(226, 239, 247, 0.91);
+}
+
+.form-control:focus {
+    background: transparent;
+}
+
+.form-control-light {
+    border-color: white;
+}
+
+.form-control-light::placeholder {
+    color: #E2EFF7;
+}
+
+.form-check-input:checked {
+    background-color: #0d6efd00;
+    border-color: #ffffff;
+}
+
+@media(max-width: 990px) {
+    .btn-container-services {
+        top: unset;
+        bottom: 0;
+        right: unset;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+@media(max-width:576px) {
+    .logo {
+        width: 60px;
+    }
+
+    .h-400 {
+        height: 400px;
+    }
+
+    .h-300 {
+        height: 300px;
+    }
+
+    .w-lg-fit-content {
+        width: 100%;
+    }
+
+    .icon-sm-size {
+        height: 30px;
+    }
+
+    .title-height {
+        height: unset;
+    }
+
+    .news img {
+        border-radius: 15px;
+        height: 200px;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .form-control::placeholder {
+        color: #999999;
+        font-size: 14px;
+    }
+
+    .about-info-container {
+        bottom: -250px;
+    }
+
+    .pt-custom {
+        padding-top: 300px;
+    }
+}

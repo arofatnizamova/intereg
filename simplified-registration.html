@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intereg</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css" media="all">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="bg-main">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container border-bottom">
+                <a class="navbar-brand" href="index.html">
+                    <img src="icons/logo.svg" alt="" class="logo">
+                </a>
+                <div class="d-flex d-lg-none gap-2 align-items-center">
+
+                    <div class="dropdown">
+                        <button class="btn dropdown-toggle nav-link" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            RU <span class="rounded-2 fi fi-ru  fs-5"></span>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Английский</a></li>
+                        </ul>
+                    </div>
+                    <a href="tel:+998901234567"><i class="fa-solid text-acsent  fa-phone-volume"></i></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <div class="collapse navbar-collapse justify-content-end gap-xl-4 gap-2" id="navbarNavDropdown">
+                    <ul class="navbar-nav gap-xl-4">
+                        <li class="nav-item">
+                            <a class="nav-link " href="index.html">Главная</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="about.html">О нас</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="partners.html">Наши партнеты</a>
+                        </li>
+                        <li class="nav-item">
+                            <div class="dropdown">
+                                <button class="nav-link active" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Услуги
+                                </button>
+                                <ul class="dropdown-menu ">
+                                    <li><a class="dropdown-item nav-link ps-3" href="registration.html">Регистрация медицинских изделий</a></li>
+                                    <li><a class="dropdown-item nav-link ps-3" href="changes.html">Продление и внесение изменений ру</a></li>
+                                    <li><a class="dropdown-item nav-link ps-3" href="sertification.html">Сертификация продукции</a></li>
+                                    <li><a class="dropdown-item nav-link ps-3" href="registration-medicine.html">Регистрация лекарственных средств</a></li>
+                                    <li><a class="dropdown-item nav-link ps-3" href="customs.html">Таможенное оформление образцов для регистрации</a></li>
+                                    <li><a class="dropdown-item nav-link ps-3" href="simplified-registration.html">Упрощенная регистрация</a></li>
+                                    <li><a class="dropdown-item nav-link ps-3" href="import-permit.html">Разрешение на ввоз</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="news.html">Новости и Статьи</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacts.html">Контакты</a>
+                        </li>
+                    </ul>
+                    <a href="tel:+998901234567" class="nav-link d-lg-block d-none"><i class="fa-solid fa-phone-volume"></i>+99890 123-45-67</a>
+                    <div class="dropdown d-lg-block d-none">
+                        <button class="btn dropdown-toggle nav-link" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            RU <span class="rounded-2 fi fi-ru  fs-5"></span>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item nav-link px-1" href="#">Английский</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="pb-lg-5 position-relative bg-main">
+            <img src="images/services-page/banner-img-2.png" alt="" class="img-fluid d-lg-block d-none banner-img-position">
+            <div class="container ">
+                <div class="row d-lg-flex d-none">
+                    <div class="col-lg-6">
+                        <div class="w-100 pe-lg-5 h-100 py-lg-5">
+                            <h3 class="text-corp text-2xl mb-lg-5 lh-sm fw-bold">Регистрация по признанию</h3>
+                            <p class="text-sm">Мы помогаем лидерам мирового рынка выводить инновационную продукцию в Узбекистан в кратчайшие сроки, используя механизм признания результатов иностранных
+                                регистраций
+                            </p>
+                            <a href="#contacts" class="btn btn-primary btn-sm px-5 py-2 d-block w-lg-fit-content mt-5">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="position-relative d-lg-none d-block">
+                <img src="images/services-page/banner-img-2.png" alt="" class="img-fluid h-400 object-fit-cover w-100">
+                <div class="bg-overlay position-absolute w-100 h-100 z-2 top-0 left-0"></div>
+                <div class="position-absolute w-100 h-100 top-0 start-0  text-center z-3">
+                    <div class="container h-100">
+                        <div class="h-100 d-flex align-items-center">
+                            <div class="py-5">
+                                <h3 class="text-corp text-2xl lh-sm fw-bold">Регистрация по признанию</h3>
+                                <p class="text-sm">Мы помогаем лидерам мирового рынка выводить инновационную продукцию в Узбекистан в кратчайшие сроки, используя механизм признания результатов
+                                    иностранных регистраций
+                                </p>
+                                <a href="#contacts" class="btn btn-primary btn-sm px-5 py-2 d-block w-100 mt-5">Подробнее</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-5 bg-light-blue">
+            <div class="container">
+                <h3 class="mb-5 mt-lg-5 fw-bold text-corp text-lg-start text-center text-uppercase text-xl">Наши услуги</h3>
+                <div class="row pt-lg-5 justify-content-between gy-4">
+                    <div class="col-lg-5">
+                        <img src="images/services-page/section-img-1.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="w-100 h-100 d-flex align-items-center">
+                            <ul class="list-unstyled text-sm mb-0 lh-sm">
+                                <li class="d-flex  gap-3 mb-4">
+                                    <i class="bi bi-check-circle-fill text-corp"></i>
+                                    <div class="">
+                                        <p class="fw-bold mb-1">Условие</p>
+                                        <p class="mb-0">
+                                            Наличие одного из сертификатов от регуляторов <span class="fw-bold">
+                                                FDA, CE, EMA, PMDA, MFDS или MHRA
+                                            </span>
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="d-flex  gap-3 mb-4">
+                                    <i class="bi bi-check-circle-fill text-corp"></i>
+                                    <div class="">
+                                        <p class="fw-bold mb-1">Ваше преимущество</p>
+                                        <p class="mb-0">
+                                            Срок экспертизы составляет всего 15 рабочих дней
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="d-flex  gap-3 mb-4">
+                                    <i class="bi bi-check-circle-fill text-corp"></i>
+                                    <div class="">
+                                        <p class="fw-bold mb-1">Экономия ресурсов</p>
+                                        <p class="mb-0">
+                                            Процедура не требует предоставления образцов, проведения локальных испытаний, клинических исследований и инспектирования производства по ISO 13485
+                                        </p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-5 bg-main">
+            <div class="container">
+                <div class="bg-white p-lg-5 p-4">
+                    <h3 class="fw-bold text-corp text-lg mb-5">Нормативно-правовые акты</h3>
+                    <ul class="list-unstyled text-sm mb-0">
+                        <li class="mb-3">
+                            <a href="#" class="d-flex border-bottom align-items-center justify-content-between">
+                                <span class="text-uppercase">Медицинские изделия</span>
+                                <i class="bi bi-filetype-pdf fs-3"></i>
+                            </a>
+                        </li>
+                        <li class="mb-3">
+                            <a href="#" class="d-flex border-bottom align-items-center justify-content-between">
+                                <span class="text-uppercase">Бады</span>
+                                <i class="bi bi-filetype-pdf fs-3"></i>
+                            </a>
+                        </li>
+                        <li class="mb-3">
+                            <a href="#" class="d-flex border-bottom align-items-center justify-content-between">
+                                <span class="text-uppercase">Сертификация</span>
+                                <i class="bi bi-filetype-pdf fs-3"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section id="contacts" class="py-5 bg-main">
+            <div class="container">
+                <div class="bg-corp rounded-3">
+                    <div class="row gy-4 justify-content-lg-between justify-content-center">
+                        <div class="col-xxl-6 col-lg-8">
+                            <div class="w-100 px-lg-5 px-4 py-4 text-white h-100 d-flex align-items-center">
+                                <form action="">
+                                    <h3 class="text-uppercase text-lg-start text-center fw-bold text-xl">
+                                        Остались вопросы?
+                                    </h3>
+                                    <p class="text-lg text-lg-start text-center">Свяжитесь с нами</p>
+                                    <input type="text" placeholder="Имя" class="form-control mb-4 form-control-light">
+                                    <input type="tel" placeholder="Телефон" class="form-control mb-4 form-control-light">
+                                    <textarea name="" id="" placeholder="Сообщение" class="form-control mb-4 form-control-light"></textarea>
+                                    <div class="mb-3 form-check">
+                                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                                        <label class="form-check-label text-xs opacity-75" for="exampleCheck1">Я соглашаюсь на обработку персональных данных и принимаю условия Политики
+                                            конфиденциальности</label>
+                                    </div>
+                                    <button type="submit" class="btn w-lg-fit-content btn-light btn-sm px-5 py-2 me-xxl-4">
+                                        Написать нам
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-8">
+                            <div class="w-100 pt-lg-5 h-100 d-flex justify-content-center">
+                                <img src="images/services-page/person.png" alt="" class="img-fluid object-fit-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-light-blue py-5">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-4">
+                    <div class="w-100">
+                        <img src="icons/logo.svg" alt="" class="footer-logo">
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="w-100">
+                        <p class="text-corp fw-semibold">Услуги</p>
+                        <ul class="list-unstyled text-corp text-xs">
+                            <li>
+                                <a href="registration.html" class="mb-3 d-block">Регистрация медицинских изделий</a>
+                            </li>
+                            <li>
+                                <a href="registration.html" class="mb-3 d-block">Продление и внесение изменений ру</a>
+                            </li>
+                            <li>
+                                <a href="registration.html" class="mb-3 d-block">Сертификация продукции</a>
+                            </li>
+                            <li>
+                                <a href="registration.html" class="mb-3 d-block">Регистрация лекарственных средств</a>
+                            </li>
+                            <li>
+                                <a href="registration.html" class="mb-3 d-block">Таможенное оформление образцов для регистрации</a>
+                            </li>
+                            <li>
+                                <a href="registration.html" class="mb-3 d-block">Упрощенная регистрация</a>
+                            </li>
+                            <li>
+                                <a href="registration.html" class="mb-3 d-block">Разрешение на ввоз</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <div class="w-100">
+                        <p class="text-corp fw-semibold">Ссылки</p>
+                        <ul class="list-unstyled text-corp text-xs">
+                            <li>
+                                <a href="index.html" class="mb-3 d-block">Главная</a>
+                            </li>
+                            <li>
+                                <a href="about.html" class="mb-3 d-block">О нас</a>
+                            </li>
+                            <li>
+                                <a href="partners.html" class="mb-3 d-block">Наши партнеры</a>
+                            </li>
+                            <li>
+                                <a href="index.html#services" class="mb-3 d-block">Услуги</a>
+                            </li>
+                            <li>
+                                <a href="news.html" class="mb-3 d-block">Новости и статьи</a>
+                            </li>
+                            <li>
+                                <a href="contacts.html" class="mb-3 d-block">Контакты</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <div class="w-100">
+                        <p class="text-corp fw-semibold">Контакты</p>
+                        <ul class="list-unstyled text-corp text-xs">
+                            <li>
+                                <a href="tel:+998884905530" class="mb-3 d-flex align-items-center gap-2">
+                                    <i class="bi bi-telephone-plus  fs-6"></i>
+                                    <span>+998 88 490-55-30</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="mailto:info.reg@intrade.uz" class="mb-3 d-flex align-items-center gap-2">
+                                    <i class="bi bi-envelope  fs-6"></i>
+                                    <span>info.reg@intrade.uz</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://wa.me/998884905530" class="mb-3 d-flex align-items-center gap-2">
+                                    <i class="bi bi-whatsapp  fs-6"></i>
+                                    <span>@info_intereg</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://t.me/info_intereg" class="mb-3 d-flex align-items-center gap-2">
+                                    <i class="bi bi-telegram  fs-6"></i>
+                                    <span>@info_intereg</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://kit.fontawesome.com/ab16f4767e.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+
+</body>
+
+</html>
